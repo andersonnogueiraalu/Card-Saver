@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "CoUx2ip3PDUK7DYxqwgx0"
+uri = "file://credit-card-api.zip"
+type = "unspecified"
+title = "credit-card-api.zip — Projeto Spring Boot"
